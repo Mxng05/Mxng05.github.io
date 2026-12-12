@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สุขสมมานะดี ศรีคำ — Portfolio UX/UI, Web และ Creative Media</title>
+  <meta name="description" content="Portfolio ของสุขสมมานะดี ศรีคำ นักศึกษาครีเอทีฟพัฒนาเว็บไซต์ มทร.ธัญบุรี ผลงาน UX/UI, เว็บไซต์, กราฟิก ภาพถ่าย และสื่อดิจิทัล">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="สุขสมมานะดี ศรีคำ — Portfolio UX/UI, Web และ Creative Media">
+  <meta property="og:description" content="Portfolio ของสุขสมมานะดี ศรีคำ นักศึกษาครีเอทีฟพัฒนาเว็บไซต์ มทร.ธัญบุรี ผลงาน UX/UI, เว็บไซต์, กราฟิก ภาพถ่าย และสื่อดิจิทัล">
+  <meta property="og:image" content="assets/images/og-cover.jpg">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">สุขสมมานะดี ศรีคำ</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">เมนู</button>
+      <nav id="nav" aria-label="เมนูหลัก">
+        <a href="index.html#works">ผลงาน</a>
+        <a href="index.html#about">เกี่ยวกับฉัน</a>
+        <a href="index.html#skills">ทักษะ</a>
+        <a href="index.html#contact">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Portfolio — สมัครฝึกงาน</p>
+        <h1><span>สุขสมมานะดี</span> <span>ศรีคำ</span></h1>
+        <p class="lead">นักศึกษาสาขาครีเอทีฟพัฒนาเว็บไซต์ ชั้นปีที่ 3 มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี สนใจงานด้าน UX/UI Design และการออกแบบเว็บไซต์ ชอบคิดไอเดียใหม่ ๆ และนำมาต่อยอดเป็นผลงาน</p>
+        <p class="actions"><a class="btn solid" href="#works">ดูผลงาน</a><a class="btn" href="#contact">ติดต่อฉัน</a></p>
+      </div>
+      <div class="portrait"><img src="assets/images/profile.webp" width="800" height="1067" alt="รูปโปรไฟล์ของสุขสมมานะดี ศรีคำ" fetchpriority="high"></div>
+      <ul class="fields" aria-label="สายงานที่สนใจ"><li>UX/UI Design</li><li>Web Design &amp; Development</li><li>Content &amp; Creative</li><li>Graphic &amp; Media Production</li><li>Photography</li></ul>
+    </section>
+
+    <section id="works" class="section wrap">
+      <div class="section-head"><h2>ผลงานที่คัดเลือก</h2><p>Selected Works</p></div>
+      <div class="filters" role="group" aria-label="กรองตามหมวดหมู่"><button type="button" data-filter="all" aria-pressed="true">ทั้งหมด</button><button type="button" data-filter="uxui" aria-pressed="false">UX/UI Design</button><button type="button" data-filter="web" aria-pressed="false">Web Design</button><button type="button" data-filter="graphic" aria-pressed="false">Graphic Design</button><button type="button" data-filter="photo" aria-pressed="false">Photography</button><button type="button" data-filter="media" aria-pressed="false">Creative Media</button></div>
+      <div class="grid">
+        <article class="card wide" data-cat="uxui web">
+          <a href="projects/cpha.html">
+            <div class="thumb"><img src="assets/images/cover-cpha.webp" width="956" height="660" alt="หน้าแรกเว็บไซต์วิทยาลัยนักบริหารสาธารณสุขที่ออกแบบใน Figma" loading="lazy" decoding="async"></div>
+            <h3>วิทยาลัยนักบริหารสาธารณสุข</h3>
+            <p>UX/UI Design · Web Design · ใช้งานจริง</p>
+          </a>
+        </article>
+        <article class="card half" data-cat="uxui web">
+          <a href="projects/club-mc.html">
+            <div class="thumb"><img src="assets/images/cover-clubmc.webp" width="960" height="660" alt="หน้าเว็บ Club MC บนหน้าจอคอมพิวเตอร์" loading="lazy" decoding="async"></div>
+            <h3>Club MC</h3>
+            <p>UX/UI · Web Design</p>
+          </a>
+        </article>
+        <article class="card half tall" data-cat="graphic">
+          <a href="projects/campaign.html">
+            <div class="thumb"><img src="assets/images/poster-child-1.webp" width="1080" height="1350" alt="โปสเตอร์ ถ่ายเด็กได้ แต่โพสต์ได้ไหม" loading="lazy" decoding="async"></div>
+            <h3>โปสเตอร์รณรงค์การโพสต์ภาพเด็ก</h3>
+            <p>Graphic Design</p>
+          </a>
+        </article>
+        <article class="card half" data-cat="web">
+          <a href="projects/wordpress.html">
+            <div class="thumb"><img src="assets/images/cover-wp-ayutthaya.webp" width="900" height="621" alt="เว็บไซต์ท่องเที่ยวอยุธยาที่สร้างด้วย WordPress" loading="lazy" decoding="async"></div>
+            <h3>เว็บไซต์ WordPress: อยุธยา และ อาหารไทย</h3>
+            <p>Web Design</p>
+          </a>
+        </article>
+        <article class="card half" data-cat="graphic">
+          <a href="projects/graphic.html">
+            <div class="thumb"><img src="assets/images/poster-antidrug.webp" width="1600" height="1131" alt="โปสเตอร์วันต่อต้านยาเสพติด" loading="lazy" decoding="async"></div>
+            <h3>โปสเตอร์ สื่อประชาสัมพันธ์ และโลโก้</h3>
+            <p>Graphic Design</p>
+          </a>
+        </article>
+        <article class="card half" data-cat="photo">
+          <a href="projects/photography.html">
+            <div class="thumb"><img src="assets/images/photo-skylight.webp" width="1600" height="1200" alt="ภาพถ่ายช่องแสงบนเพดานมองจากด้านล่าง" loading="lazy" decoding="async"></div>
+            <h3>ภาพถ่าย</h3>
+            <p>Photography</p>
+          </a>
+        </article>
+        <article class="card half" data-cat="media">
+          <a href="projects/media.html">
+            <div class="thumb"><img src="assets/images/video-ae.webp" width="1280" height="720" alt="ภาพจากวิดีโอเอฟเฟกต์เปลี่ยนรูปลักษณ์" loading="lazy" decoding="async"></div>
+            <h3>วิดีโอ เอฟเฟกต์ และงานผลิตสื่อ</h3>
+            <p>Creative Media</p>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section alt"><div class="wrap">
+      <div class="section-head"><h2>เกี่ยวกับฉัน</h2><p>About Me</p></div>
+      <div class="cols">
+        <div>
+          <p class="big">มีทักษะด้านการออกแบบ การวางโครงสร้างเว็บไซต์ และการคิดคอนเทนต์ รวมถึงถ่ายภาพและผลิตสื่อดิจิทัลเบื้องต้นได้</p>
+          <p>พร้อมนำความรู้มาพัฒนาผลงานจริง และเรียนรู้จากประสบการณ์การทำงาน</p>
+          <h3>จุดเด่นและลักษณะการทำงาน</h3>
+          <ul class="plain"><li>เปิดรับความคิดเห็น</li><li>เรียนรู้สิ่งใหม่ได้ดี</li><li>ให้ความสำคัญกับความรับผิดชอบและตรงต่อเวลา</li></ul>
+        </div>
+        <div>
+          <h3>การศึกษา</h3>
+          <ol class="timeline"><li><time>2024 – ปัจจุบัน</time><strong>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</strong><span>ปริญญาตรี ชั้นปีที่ 3 คณะเทคโนโลยีสื่อสารมวลชน สาขาครีเอทีฟพัฒนาเว็บไซต์ · GPA 3.08</span></li></ol>
+          <h3>ผลงานและโครงงาน</h3>
+          <ol class="timeline">
+            <li><time>2024 – 2025</time><strong>รางวัลชนะเลิศ RMUTT Channel Content Creator Award Season 2</strong><span>ประเภท Short Clip ได้รับทุนการศึกษา 30,000 บาท · รับผิดชอบการจัดองค์ประกอบภาพ ถ่ายทำ คิดธีมและมูดวิดีโอ และออกแบบโลโก้รายการ</span></li>
+            <li><time>2025 – 2026</time><strong>ออกแบบหน้าจอเว็บไซต์ด้วย Figma ให้วิทยาลัยนักบริหารสาธารณสุข</strong><span>ได้นำไปใช้งานจริง ขึ้น Google หน้าแรก · <a href="projects/cpha.html">ดูรายละเอียด</a></span></li>
+            <li><time>2026</time><strong>โครงการปริญญานิพนธ์: การออกแบบระบบแจ้งเตือนตารางเรียนอัจฉริยะ</strong><span>การพัฒนาระบบนวัตกรรมการสื่อสารเพื่อการศึกษา ทีมนักศึกษา 3 คน · รับผิดชอบออกแบบ UX/UI และร่วมจัดทำรูปเล่ม</span></li>
+          </ol>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="skills" class="section wrap">
+      <div class="section-head"><h2>ทักษะ</h2><p>Skills</p></div>
+      <div class="skills">
+        <div><h3>การออกแบบ UX/UI</h3><ul><li>ออกแบบหน้าตาและส่วนต่าง ๆ ของเว็บไซต์</li><li>จัดวางองค์ประกอบและโครงสร้างหน้าเว็บไซต์</li><li>ออกแบบโดยคำนึงถึงความสะดวกในการใช้งานของผู้ใช้</li><li>ใช้งาน Figma ในการออกแบบหน้าจอและต้นแบบเว็บไซต์</li></ul></div>
+        <div><h3>การออกแบบและพัฒนาเว็บไซต์</h3><ul><li>ออกแบบและสร้างเว็บไซต์เบื้องต้น</li><li>มีพื้นฐาน HTML และ CSS</li><li>สามารถสร้างและจัดการเว็บไซต์ด้วย WordPress</li><li>จัดวางเนื้อหาและองค์ประกอบเว็บไซต์ให้เหมาะสมกับการใช้งาน</li></ul></div>
+        <div><h3>การสร้างสรรค์เนื้อหาและไอเดีย</h3><ul><li>คิดไอเดียและวางแผนคอนเทนต์สำหรับเว็บไซต์และสื่อ</li><li>สร้างสรรค์เนื้อหาให้เหมาะกับกลุ่มเป้าหมาย</li><li>วางโครงสร้างและจัดหมวดหมู่เนื้อหาบนเว็บไซต์</li><li>มีความคิดสร้างสรรค์และสามารถต่อยอดไอเดียเป็นผลงาน</li></ul></div>
+        <div><h3>การออกแบบกราฟิกและผลิตสื่อ</h3><ul><li>ออกแบบกราฟิก โปสเตอร์ และสื่อประชาสัมพันธ์</li><li>ถ่ายภาพและตกแต่งภาพ</li><li>ตัดต่อวิดีโอและทำ Motion Graphics เบื้องต้น</li></ul></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section dark"><div class="wrap">
+      <div class="section-head"><h2>ติดต่อ</h2><p>Contact</p></div>
+      <p class="big">สนใจรับนักศึกษาฝึกงาน ติดต่อได้ที่</p>
+      <a class="mail" href="mailto:suksommanadeesrikham@gmail.com">suksommanadeesrikham@gmail.com</a>
+      <dl><div><dt>โทรศัพท์</dt><dd><a href="tel:+66641512916">064-151-2916</a></dd></div><div><dt>ที่อยู่</dt><dd>ลำลูกกา, ปทุมธานี, ประเทศไทย</dd></div></dl>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><span>© 2026 สุขสมมานะดี ศรีคำ</span><a href="#main">กลับขึ้นด้านบน ↑</a></div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
