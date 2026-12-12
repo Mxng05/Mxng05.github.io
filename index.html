@@ -1,145 +1,271 @@
 <!doctype html>
 <html lang="th">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>สุขสมมานะดี ศรีคำ — Portfolio UX/UI, Web และ Creative Media</title>
-  <meta name="description" content="Portfolio ของสุขสมมานะดี ศรีคำ นักศึกษาครีเอทีฟพัฒนาเว็บไซต์ มทร.ธัญบุรี ผลงาน UX/UI, เว็บไซต์, กราฟิก ภาพถ่าย และสื่อดิจิทัล">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="สุขสมมานะดี ศรีคำ — Portfolio UX/UI, Web และ Creative Media">
-  <meta property="og:description" content="Portfolio ของสุขสมมานะดี ศรีคำ นักศึกษาครีเอทีฟพัฒนาเว็บไซต์ มทร.ธัญบุรี ผลงาน UX/UI, เว็บไซต์, กราฟิก ภาพถ่าย และสื่อดิจิทัล">
-  <meta property="og:image" content="assets/images/og-cover.jpg">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<title>DEE — Portfolio UX/UI, Web และ Creative Media</title>
+<meta name="description" content="Portfolio ของ DEE (สุขสมมานะดี ศรีคำ) นักศึกษาครีเอทีฟพัฒนาเว็บไซต์ ผลงาน UX/UI, เว็บไซต์, กราฟิก ภาพถ่าย และสื่อดิจิทัล">
+<meta property="og:title" content="DEE — Portfolio">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#111;--mut:#6b6b6b;--line:#e3e3e3;--soft:#f3f3f1;--acc:#2b3cff;--pad:clamp(20px,5vw,72px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121212;--fg:#f2f2f2;--mut:#9a9a9a;--line:#2c2c2c;--soft:#1c1c1c;--acc:#8c96ff;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.75 Anuphan,"Noto Sans Thai",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--fg);color:var(--bg);padding:8px 12px;z-index:99}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px var(--pad)}
+.logo{font-weight:700;font-size:1.25rem;letter-spacing:.04em;text-decoration:none}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--mut);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav ul a:hover{color:var(--fg)}.nav ul a.on{color:var(--fg);border-color:var(--acc)}
+.burger{display:none;background:none;border:1px solid var(--line);color:inherit;border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+section{padding:clamp(64px,10vw,128px) var(--pad)}
+h2{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;margin:0 0 40px;font-weight:700}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;border:1.5px solid var(--fg);text-decoration:none;font:600 .95rem Anuphan,sans-serif;background:none;color:var(--fg);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}.btn.fill{background:var(--fg);color:var(--bg)}.btn:active{transform:none}
+.btn[disabled]{opacity:.4;pointer-events:none}
+/* hero */
+#home{min-height:calc(100svh - 58px);display:grid;grid-template-columns:7fr 5fr;gap:var(--pad);align-items:end;padding-top:48px;padding-bottom:48px}
+.big{font-size:clamp(6rem,24vw,21rem);line-height:.8;font-weight:700;letter-spacing:-.06em;margin:0 0 .12em -.04em}
+.big span{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.big span:nth-child(2){animation-delay:.08s}.big span:nth-child(3){animation-delay:.16s;color:var(--acc)}
+@keyframes rise{from{transform:translateY(40%);opacity:0}}
+.role{font-weight:600;font-size:1.15rem;margin:0 0 12px}
+.lead{color:var(--mut);max-width:34em;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.photo{aspect-ratio:4/5;background:var(--soft);overflow:hidden;border-radius:4px 4px 120px 4px;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo b{position:absolute;inset:0;display:grid;place-items:center;font-size:6rem;color:var(--line)}
+/* about */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:var(--pad)}
+.about p{margin:0 0 1.2em;max-width:38em;font-size:1.1rem}
+.facts{display:grid;gap:0;border-top:1px solid var(--line);margin-top:32px}
+.facts div{display:grid;grid-template-columns:9em 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mut)}.facts dd{margin:0}
+/* works */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.filters button{font:inherit;font-size:.92rem;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer;transition:.2s}
+.filters button:hover{color:var(--fg);border-color:var(--fg)}
+.filters button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:40px 24px}
+.work{grid-column:span 4}.work.l{grid-column:span 7}.work.m{grid-column:span 5}
+.work[hidden]{display:none}
+.shot{position:relative;aspect-ratio:4/3;background:var(--soft);overflow:hidden;border:0;padding:0;width:100%;cursor:zoom-in;display:block}
+.work.l .shot{aspect-ratio:16/10}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.shot:hover img{transform:scale(1.04)}
+.shot .ph{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:var(--mut);font-size:.9rem}
+.meta{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-top:14px}
+.meta h3{margin:0;font-size:1.25rem;line-height:1.35}
+.tag{color:var(--mut);font-size:.88rem;white-space:nowrap}
+.work p{margin:6px 0 10px;color:var(--mut);font-size:.95rem;max-width:36em}
+.tools{font-size:.85rem;color:var(--mut);margin:0 0 10px}
+.links{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:.92rem}
+.links a{text-decoration:none;border-bottom:1.5px solid var(--acc)}
+.links a:hover{color:var(--acc)}
+.all{margin-top:56px;padding:32px;background:var(--soft);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.all p{margin:0;font-size:1.15rem;font-weight:600}
+/* pdf */
+.pdf{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:start}
+.docs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.docs button{width:100%;text-align:left;font:inherit;background:none;color:inherit;border:0;border-bottom:1px solid var(--line);padding:16px 12px;cursor:pointer;transition:background .2s}
+.docs button:hover{background:var(--soft)}.docs button[aria-current=true]{box-shadow:inset 3px 0 var(--acc);background:var(--soft)}
+.docs strong{display:block}.docs span{font-size:.85rem;color:var(--mut)}
+.viewer{border:1px solid var(--line);min-height:420px;display:flex;flex-direction:column;background:var(--bg)}
+.viewer:fullscreen{background:var(--bg)}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 12px;border-bottom:1px solid var(--line)}
+.bar .t{margin-right:auto;font-weight:600;font-size:.95rem}
+.bar .btn{padding:7px 14px;font-size:.85rem}
+.pages{overflow:auto;max-height:78vh;background:var(--soft);padding:16px;flex:1;text-align:center}
+.viewer:fullscreen .pages{max-height:none}
+.pages canvas{max-width:none;margin:0 auto 14px;display:block;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.15)}
+.msg{padding:48px 24px;color:var(--mut);text-align:center}
+.msg a{color:var(--acc)}
+.spin{width:28px;height:28px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;margin:0 auto 12px;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(1turn)}}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pad)}
+.skills h3{margin:0 0 16px;font-size:1.2rem;padding-bottom:12px;border-bottom:2px solid var(--fg)}
+.skills ul{list-style:none;margin:0;padding:0}.skills li{padding:8px 0;border-bottom:1px solid var(--line)}
+.skills li small{color:var(--mut);margin-left:6px}
+/* contact */
+#contact{background:var(--fg);color:var(--bg)}
+#contact h2{font-size:clamp(2.4rem,8vw,6.5rem);line-height:1;max-width:11em}
+.mail{font-size:clamp(1.1rem,3.2vw,2.2rem);font-weight:600;word-break:break-all;text-decoration:none;border-bottom:2px solid currentColor}
+.cl{display:flex;gap:32px 48px;flex-wrap:wrap;margin:36px 0;opacity:.85}
+#contact .btn{border-color:var(--bg);color:var(--bg)}#contact .btn.fill{background:var(--bg);color:var(--fg)}
+footer{padding:20px var(--pad);display:flex;justify-content:space-between;color:var(--mut);font-size:.88rem}
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-height:84vh;margin:auto;border-radius:4px}
+dialog p{text-align:center;margin:10px 0 0}dialog .btn{position:fixed;top:16px;right:16px;border-color:#fff;color:#fff;background:#000}
+@media (max-width:900px){
+ .burger{display:block}
+ .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px var(--pad)}
+ .nav ul.open{display:flex}.nav ul a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ #home,.about,.pdf,.skills{grid-template-columns:1fr}
+ .photo{max-width:340px;order:-1}
+ .work,.work.l,.work.m{grid-column:span 12}
+ .grid{grid-template-columns:repeat(12,1fr)}
+ .pages{max-height:70vh;padding:8px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html">สุขสมมานะดี ศรีคำ</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">เมนู</button>
-      <nav id="nav" aria-label="เมนูหลัก">
-        <a href="index.html#works">ผลงาน</a>
-        <a href="index.html#about">เกี่ยวกับฉัน</a>
-        <a href="index.html#skills">ทักษะ</a>
-        <a href="index.html#contact">ติดต่อ</a>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero wrap">
-      <div class="hero-text">
-        <p class="eyebrow">Portfolio — สมัครฝึกงาน</p>
-        <h1><span>สุขสมมานะดี</span> <span>ศรีคำ</span></h1>
-        <p class="lead">นักศึกษาสาขาครีเอทีฟพัฒนาเว็บไซต์ ชั้นปีที่ 3 มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี สนใจงานด้าน UX/UI Design และการออกแบบเว็บไซต์ ชอบคิดไอเดียใหม่ ๆ และนำมาต่อยอดเป็นผลงาน</p>
-        <p class="actions"><a class="btn solid" href="#works">ดูผลงาน</a><a class="btn" href="#contact">ติดต่อฉัน</a></p>
-      </div>
-      <div class="portrait"><img src="assets/images/profile.webp" width="800" height="1067" alt="รูปโปรไฟล์ของสุขสมมานะดี ศรีคำ" fetchpriority="high"></div>
-      <ul class="fields" aria-label="สายงานที่สนใจ"><li>UX/UI Design</li><li>Web Design &amp; Development</li><li>Content &amp; Creative</li><li>Graphic &amp; Media Production</li><li>Photography</li></ul>
-    </section>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+<header><div class="nav">
+ <a class="logo" href="#home">DEE</a>
+ <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">เมนู</button>
+ <ul id="menu">
+  <li><a href="#home">หน้าแรก</a></li><li><a href="#about">เกี่ยวกับฉัน</a></li><li><a href="#works">ผลงาน</a></li><li><a href="#skills">ทักษะ</a></li><li><a href="#contact">ติดต่อ</a></li>
+ </ul>
+</div></header>
+<main id="main">
+<section id="home">
+ <div>
+  <h1 class="big" aria-label="DEE"><span>D</span><span>E</span><span>E</span></h1>
+  <p class="role">นักศึกษาสาขาครีเอทีฟพัฒนาเว็บไซต์</p>
+  <p class="lead">ผมสนใจการออกแบบประสบการณ์ผู้ใช้งาน การออกแบบเว็บไซต์ และการสร้างสรรค์สื่อดิจิทัล โดยให้ความสำคัญกับการออกแบบที่สวยงาม ใช้งานง่าย และตอบโจทย์ผู้ใช้งาน</p>
+  <div class="cta"><a class="btn fill" href="#works">ดูผลงาน</a>
+   <a class="btn" id="resume" href="assets/resume.pdf" download hidden>ดาวน์โหลดเรซูเม่</a></div>
+ </div>
+ <div class="photo"><b aria-hidden="true">D</b><img src="assets/images/profile.webp" alt="รูปโปรไฟล์ของ DEE" width="800" height="1000" onerror="this.remove()"></div>
+</section>
 
-    <section id="works" class="section wrap">
-      <div class="section-head"><h2>ผลงานที่คัดเลือก</h2><p>Selected Works</p></div>
-      <div class="filters" role="group" aria-label="กรองตามหมวดหมู่"><button type="button" data-filter="all" aria-pressed="true">ทั้งหมด</button><button type="button" data-filter="uxui" aria-pressed="false">UX/UI Design</button><button type="button" data-filter="web" aria-pressed="false">Web Design</button><button type="button" data-filter="graphic" aria-pressed="false">Graphic Design</button><button type="button" data-filter="photo" aria-pressed="false">Photography</button><button type="button" data-filter="media" aria-pressed="false">Creative Media</button></div>
-      <div class="grid">
-        <article class="card wide" data-cat="uxui web">
-          <a href="projects/cpha.html">
-            <div class="thumb"><img src="assets/images/cover-cpha.webp" width="956" height="660" alt="หน้าแรกเว็บไซต์วิทยาลัยนักบริหารสาธารณสุขที่ออกแบบใน Figma" loading="lazy" decoding="async"></div>
-            <h3>วิทยาลัยนักบริหารสาธารณสุข</h3>
-            <p>UX/UI Design · Web Design · ใช้งานจริง</p>
-          </a>
-        </article>
-        <article class="card half" data-cat="uxui web">
-          <a href="projects/club-mc.html">
-            <div class="thumb"><img src="assets/images/cover-clubmc.webp" width="960" height="660" alt="หน้าเว็บ Club MC บนหน้าจอคอมพิวเตอร์" loading="lazy" decoding="async"></div>
-            <h3>Club MC</h3>
-            <p>UX/UI · Web Design</p>
-          </a>
-        </article>
-        <article class="card half tall" data-cat="graphic">
-          <a href="projects/campaign.html">
-            <div class="thumb"><img src="assets/images/poster-child-1.webp" width="1080" height="1350" alt="โปสเตอร์ ถ่ายเด็กได้ แต่โพสต์ได้ไหม" loading="lazy" decoding="async"></div>
-            <h3>โปสเตอร์รณรงค์การโพสต์ภาพเด็ก</h3>
-            <p>Graphic Design</p>
-          </a>
-        </article>
-        <article class="card half" data-cat="web">
-          <a href="projects/wordpress.html">
-            <div class="thumb"><img src="assets/images/cover-wp-ayutthaya.webp" width="900" height="621" alt="เว็บไซต์ท่องเที่ยวอยุธยาที่สร้างด้วย WordPress" loading="lazy" decoding="async"></div>
-            <h3>เว็บไซต์ WordPress: อยุธยา และ อาหารไทย</h3>
-            <p>Web Design</p>
-          </a>
-        </article>
-        <article class="card half" data-cat="graphic">
-          <a href="projects/graphic.html">
-            <div class="thumb"><img src="assets/images/poster-antidrug.webp" width="1600" height="1131" alt="โปสเตอร์วันต่อต้านยาเสพติด" loading="lazy" decoding="async"></div>
-            <h3>โปสเตอร์ สื่อประชาสัมพันธ์ และโลโก้</h3>
-            <p>Graphic Design</p>
-          </a>
-        </article>
-        <article class="card half" data-cat="photo">
-          <a href="projects/photography.html">
-            <div class="thumb"><img src="assets/images/photo-skylight.webp" width="1600" height="1200" alt="ภาพถ่ายช่องแสงบนเพดานมองจากด้านล่าง" loading="lazy" decoding="async"></div>
-            <h3>ภาพถ่าย</h3>
-            <p>Photography</p>
-          </a>
-        </article>
-        <article class="card half" data-cat="media">
-          <a href="projects/media.html">
-            <div class="thumb"><img src="assets/images/video-ae.webp" width="1280" height="720" alt="ภาพจากวิดีโอเอฟเฟกต์เปลี่ยนรูปลักษณ์" loading="lazy" decoding="async"></div>
-            <h3>วิดีโอ เอฟเฟกต์ และงานผลิตสื่อ</h3>
-            <p>Creative Media</p>
-          </a>
-        </article>
-      </div>
-    </section>
+<section id="about"><div class="about">
+ <h2>เกี่ยวกับฉัน</h2>
+ <div>
+  <p>ผมเป็นนักศึกษาสาขาครีเอทีฟพัฒนาเว็บไซต์ ที่สนใจด้านการออกแบบ UX/UI การออกแบบเว็บไซต์ และการสร้างสรรค์สื่อดิจิทัล ชอบเรียนรู้สิ่งใหม่ ๆ วางแผนและคิดแนวทางการทำงานได้ และพร้อมรับฟังความคิดเห็นเพื่อนำไปปรับปรุงผลงาน</p>
+  <p>ผมให้ความสำคัญกับความรับผิดชอบ การส่งงานตรงเวลา และการพัฒนาทักษะของตัวเองอยู่เสมอ</p>
+  <dl class="facts">
+   <div><dt>การศึกษา</dt><dd>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี คณะเทคโนโลยีสื่อสารมวลชน สาขาครีเอทีฟพัฒนาเว็บไซต์ ชั้นปีที่ 3</dd></div>
+   <div><dt>รางวัล</dt><dd>ชนะเลิศ RMUTT Channel Content Creator Award Season 2 ประเภท Short Clip</dd></div>
+   <div><dt>งานจริง</dt><dd>ออกแบบหน้าจอเว็บไซต์วิทยาลัยนักบริหารสาธารณสุขด้วย Figma และนำไปใช้งานจริง</dd></div>
+   <div><dt>ปริญญานิพนธ์</dt><dd>ระบบแจ้งเตือนตารางเรียนอัจฉริยะ (ทีม 3 คน) รับผิดชอบ UX/UI</dd></div>
+  </dl>
+ </div>
+</div></section>
 
-    <section id="about" class="section alt"><div class="wrap">
-      <div class="section-head"><h2>เกี่ยวกับฉัน</h2><p>About Me</p></div>
-      <div class="cols">
-        <div>
-          <p class="big">มีทักษะด้านการออกแบบ การวางโครงสร้างเว็บไซต์ และการคิดคอนเทนต์ รวมถึงถ่ายภาพและผลิตสื่อดิจิทัลเบื้องต้นได้</p>
-          <p>พร้อมนำความรู้มาพัฒนาผลงานจริง และเรียนรู้จากประสบการณ์การทำงาน</p>
-          <h3>จุดเด่นและลักษณะการทำงาน</h3>
-          <ul class="plain"><li>เปิดรับความคิดเห็น</li><li>เรียนรู้สิ่งใหม่ได้ดี</li><li>ให้ความสำคัญกับความรับผิดชอบและตรงต่อเวลา</li></ul>
-        </div>
-        <div>
-          <h3>การศึกษา</h3>
-          <ol class="timeline"><li><time>2024 – ปัจจุบัน</time><strong>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</strong><span>ปริญญาตรี ชั้นปีที่ 3 คณะเทคโนโลยีสื่อสารมวลชน สาขาครีเอทีฟพัฒนาเว็บไซต์ · GPA 3.08</span></li></ol>
-          <h3>ผลงานและโครงงาน</h3>
-          <ol class="timeline">
-            <li><time>2024 – 2025</time><strong>รางวัลชนะเลิศ RMUTT Channel Content Creator Award Season 2</strong><span>ประเภท Short Clip ได้รับทุนการศึกษา 30,000 บาท · รับผิดชอบการจัดองค์ประกอบภาพ ถ่ายทำ คิดธีมและมูดวิดีโอ และออกแบบโลโก้รายการ</span></li>
-            <li><time>2025 – 2026</time><strong>ออกแบบหน้าจอเว็บไซต์ด้วย Figma ให้วิทยาลัยนักบริหารสาธารณสุข</strong><span>ได้นำไปใช้งานจริง ขึ้น Google หน้าแรก · <a href="projects/cpha.html">ดูรายละเอียด</a></span></li>
-            <li><time>2026</time><strong>โครงการปริญญานิพนธ์: การออกแบบระบบแจ้งเตือนตารางเรียนอัจฉริยะ</strong><span>การพัฒนาระบบนวัตกรรมการสื่อสารเพื่อการศึกษา ทีมนักศึกษา 3 คน · รับผิดชอบออกแบบ UX/UI และร่วมจัดทำรูปเล่ม</span></li>
-          </ol>
-        </div>
-      </div>
-    </div></section>
+<section id="works">
+ <h2>ผลงานที่คัดเลือก</h2>
+ <div class="filters" role="group" aria-label="กรองผลงานตามหมวดหมู่" id="filters"></div>
+ <div class="grid" id="grid"></div>
+ <div class="all"><p>ผลงานทั้งหมดอยู่ใน Google Drive</p>
+  <a class="btn fill" href="https://drive.google.com/drive/folders/1oI0bqczyU4Ij2PO6kxoBT228xXDj6Mol?usp=sharing" target="_blank" rel="noopener">ดูผลงานทั้งหมด</a></div>
+</section>
 
-    <section id="skills" class="section wrap">
-      <div class="section-head"><h2>ทักษะ</h2><p>Skills</p></div>
-      <div class="skills">
-        <div><h3>การออกแบบ UX/UI</h3><ul><li>ออกแบบหน้าตาและส่วนต่าง ๆ ของเว็บไซต์</li><li>จัดวางองค์ประกอบและโครงสร้างหน้าเว็บไซต์</li><li>ออกแบบโดยคำนึงถึงความสะดวกในการใช้งานของผู้ใช้</li><li>ใช้งาน Figma ในการออกแบบหน้าจอและต้นแบบเว็บไซต์</li></ul></div>
-        <div><h3>การออกแบบและพัฒนาเว็บไซต์</h3><ul><li>ออกแบบและสร้างเว็บไซต์เบื้องต้น</li><li>มีพื้นฐาน HTML และ CSS</li><li>สามารถสร้างและจัดการเว็บไซต์ด้วย WordPress</li><li>จัดวางเนื้อหาและองค์ประกอบเว็บไซต์ให้เหมาะสมกับการใช้งาน</li></ul></div>
-        <div><h3>การสร้างสรรค์เนื้อหาและไอเดีย</h3><ul><li>คิดไอเดียและวางแผนคอนเทนต์สำหรับเว็บไซต์และสื่อ</li><li>สร้างสรรค์เนื้อหาให้เหมาะกับกลุ่มเป้าหมาย</li><li>วางโครงสร้างและจัดหมวดหมู่เนื้อหาบนเว็บไซต์</li><li>มีความคิดสร้างสรรค์และสามารถต่อยอดไอเดียเป็นผลงาน</li></ul></div>
-        <div><h3>การออกแบบกราฟิกและผลิตสื่อ</h3><ul><li>ออกแบบกราฟิก โปสเตอร์ และสื่อประชาสัมพันธ์</li><li>ถ่ายภาพและตกแต่งภาพ</li><li>ตัดต่อวิดีโอและทำ Motion Graphics เบื้องต้น</li></ul></div>
-      </div>
-    </section>
+<section id="pdf">
+ <h2>เอกสารผลงาน</h2>
+ <div class="pdf">
+  <ul class="docs" id="docs"></ul>
+  <div class="viewer" id="viewer">
+   <div class="bar">
+    <span class="t" id="vt">เลือกเอกสารจากรายการ</span>
+    <button class="btn" id="zo" aria-label="ซูมออก" disabled>−</button>
+    <button class="btn" id="zi" aria-label="ซูมเข้า" disabled>+</button>
+    <button class="btn" id="fs" disabled>เต็มจอ</button>
+    <a class="btn" id="dl" download hidden>ดาวน์โหลด</a>
+   </div>
+   <div class="pages" id="pages" aria-live="polite"><div class="msg">เลือกเอกสารทางซ้ายเพื่อเปิดอ่านในหน้านี้</div></div>
+  </div>
+ </div>
+</section>
 
-    <section id="contact" class="section dark"><div class="wrap">
-      <div class="section-head"><h2>ติดต่อ</h2><p>Contact</p></div>
-      <p class="big">สนใจรับนักศึกษาฝึกงาน ติดต่อได้ที่</p>
-      <a class="mail" href="mailto:suksommanadeesrikham@gmail.com">suksommanadeesrikham@gmail.com</a>
-      <dl><div><dt>โทรศัพท์</dt><dd><a href="tel:+66641512916">064-151-2916</a></dd></div><div><dt>ที่อยู่</dt><dd>ลำลูกกา, ปทุมธานี, ประเทศไทย</dd></div></dl>
-    </div></section>
-  </main>
-  <footer class="site-footer">
-    <div class="wrap"><span>© 2026 สุขสมมานะดี ศรีคำ</span><a href="#main">กลับขึ้นด้านบน ↑</a></div>
-  </footer>
-  <script src="script.js" defer></script>
+<section id="skills">
+ <h2>ทักษะ</h2>
+ <div class="skills">
+  <div><h3>การออกแบบ</h3><ul><li>UX/UI Design</li><li>Web Design</li><li>Graphic Design</li><li>Creative Thinking</li><li>Content Planning</li></ul></div>
+  <div><h3>การผลิตสื่อ</h3><ul><li>Photography</li><li>Photo Editing</li><li>Video Editing</li><li>Media Production</li></ul></div>
+  <div><h3>เครื่องมือ</h3><ul><li>Figma</li><li>Adobe Photoshop</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>Canva</li><li>WordPress</li><li>HTML / CSS <small>เบื้องต้น</small></li></ul></div>
+ </div>
+</section>
+
+<section id="contact">
+ <h2>สนใจรับนักศึกษาฝึกงาน คุยกันได้เลย</h2>
+ <a class="mail" href="mailto:suksommanadeesrikham@gmail.com">suksommanadeesrikham@gmail.com</a>
+ <div class="cl"><span>โทร <a href="tel:+66641512916">064-151-2916</a></span><span>ลำลูกกา ปทุมธานี</span></div>
+ <div class="cta"><a class="btn fill" href="mailto:suksommanadeesrikham@gmail.com">ส่งอีเมล</a>
+  <a class="btn" href="https://drive.google.com/drive/folders/1oI0bqczyU4Ij2PO6kxoBT228xXDj6Mol?usp=sharing" target="_blank" rel="noopener">Google Drive Portfolio</a></div>
+</section>
+</main>
+<footer><span>© 2026 DEE</span><a href="#home">กลับขึ้นด้านบน</a></footer>
+
+<dialog id="lb" aria-label="ภาพผลงานขนาดใหญ่"><button class="btn" id="lbx">ปิด</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+/* ===== ข้อมูลที่แก้ไขได้ =====
+   img: ใส่ path ภาพจริงใน assets/images/works/ (ถ้าไม่มีไฟล์ จะแสดงกรอบว่างแทน ไม่แสดงภาพปลอม) */
+const WORKS=[
+ {t:"วิทยาลัยนักบริหารสาธารณสุข",c:"UX/UI Design",c2:"Web Design & Development",d:"ออกแบบหน้าจอเว็บไซต์ด้วย Figma และนำไปใช้งานจริง",tools:"Figma",img:"assets/images/works/cpha.webp",size:"l",
+  links:[["ดูรายละเอียด","projects/cpha.html"],["Figma","https://www.figma.com/design/kEHgvi8tQfmIWTVMdbtURy/วิทยาลัยนักบริหารสาธารณสุข?t=k0pCRSQlYpuW6rEj-1",1],["เว็บไซต์จริง","https://cpha.moph.go.th/",1]]},
+ {t:"Club MC",c:"UX/UI Design",c2:"Web Design & Development",d:"ออกแบบหน้าเว็บ Club MC บนหน้าจอคอมพิวเตอร์",tools:"Figma",img:"assets/images/works/club-mc.webp",size:"m",
+  links:[["ดูรายละเอียด","projects/club-mc.html"],["Figma","https://www.figma.com/design/Tp5IQbfBcv0Hfp3kJXDwhJ/Club-Mc?t=k0pCRSQlYpuW6rEj-1",1]]},
+ {t:"โปสเตอร์รณรงค์ “ถ่ายเด็กได้ แต่โพสต์ได้ไหม”",c:"Graphic Design",d:"โปสเตอร์รณรงค์เรื่องการโพสต์ภาพเด็กบนโซเชียล",tools:"",img:"assets/images/works/campaign.webp",links:[["ดูรายละเอียด","projects/campaign.html"]]},
+ {t:"เว็บไซต์ WordPress: อยุธยา และอาหารไทย",c:"Web Design & Development",d:"เว็บไซต์ท่องเที่ยวและอาหารไทยที่สร้างด้วย WordPress",tools:"WordPress",img:"assets/images/works/wordpress.webp",links:[["ดูรายละเอียด","projects/wordpress.html"]]},
+ {t:"โปสเตอร์ สื่อประชาสัมพันธ์ และโลโก้",c:"Graphic Design",d:"รวมงานกราฟิก เช่น โปสเตอร์วันต่อต้านยาเสพติด",tools:"",img:"assets/images/works/graphic.webp",links:[["ดูรายละเอียด","projects/graphic.html"]]},
+ {t:"ภาพถ่าย",c:"Photography & Media Production",d:"ผลงานถ่ายภาพและตกแต่งภาพ",tools:"",img:"assets/images/works/photography.webp",links:[["ดูรายละเอียด","projects/photography.html"]]},
+ {t:"วิดีโอ เอฟเฟกต์ และงานผลิตสื่อ",c:"Creative & Content",c2:"Photography & Media Production",d:"งานตัดต่อวิดีโอและเอฟเฟกต์",tools:"",img:"assets/images/works/media.webp",links:[["ดูรายละเอียด","projects/media.html"]]}
+];
+/* เอกสาร PDF: ใส่ไฟล์ใน assets/pdf/ แล้วเพิ่มรายการ เช่น {t:"ชื่อ",d:"คำอธิบาย",src:"assets/pdf/file.pdf"} */
+const DOCS=[];
+const CATS=["ทั้งหมด","UX/UI Design","Web Design & Development","Graphic Design","Creative & Content","Photography & Media Production"];
+const $=s=>document.querySelector(s);
+/* nav */
+$("#burger").onclick=e=>{const o=$("#menu").classList.toggle("open");e.target.setAttribute("aria-expanded",o)};
+$("#menu").onclick=e=>{if(e.target.tagName==="A")$("#menu").classList.remove("open")};
+const links=[...document.querySelectorAll("#menu a")];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+(en.target.id==="pdf"?"works":en.target.id)))}}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section").forEach(s=>io.observe(s));
+/* resume: แสดงปุ่มเมื่อมีไฟล์จริง */
+fetch("assets/resume.pdf",{method:"HEAD"}).then(r=>{if(r.ok)$("#resume").hidden=false}).catch(()=>{});
+/* works */
+const grid=$("#grid"),lb=$("#lb");
+WORKS.forEach((w,i)=>{
+ const el=document.createElement("article");el.className="work "+(w.size||"");el.dataset.cats=[w.c,w.c2].filter(Boolean).join("|");
+ el.innerHTML=`<button class="shot" aria-label="ดูภาพขนาดใหญ่: ${w.t}"><span class="ph">${w.t}<br>(ยังไม่มีไฟล์ภาพ)</span><img src="${w.img}" alt="ผลงาน ${w.t}" loading="lazy" onerror="this.remove()"></button>
+ <div class="meta"><h3>${w.t}</h3><span class="tag">${w.c}</span></div><p>${w.d}</p>${w.tools?`<p class="tools">เครื่องมือ: ${w.tools}</p>`:""}
+ <div class="links">${w.links.map(l=>`<a href="${l[1]}"${l[2]?' target="_blank" rel="noopener"':""}>${l[0]}</a>`).join("")}</div>`;
+ el.querySelector(".shot").onclick=()=>{const im=el.querySelector("img");if(!im)return;$("#lbi").src=im.src;$("#lbi").alt=im.alt;$("#lbc").textContent=w.t;lb.showModal()};
+ grid.append(el);
+});
+lb.onclick=e=>{if(e.target===lb||e.target.id==="lbx")lb.close()};
+const fb=$("#filters");
+CATS.forEach((c,i)=>{const b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",i===0);b.onclick=()=>{fb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));grid.querySelectorAll(".work").forEach(w=>w.hidden=!(i===0||w.dataset.cats.split("|").includes(c)))};fb.append(b)});
+/* pdf viewer */
+const docs=$("#docs"),pages=$("#pages");let pdf=null,scale=1.1,cur=null,token=0;
+if(!DOCS.length){pages.innerHTML='<div class="msg">ยังไม่มีไฟล์ PDF ในระบบ<br>เพิ่มไฟล์ใน assets/pdf/ แล้วลงทะเบียนในตัวแปร DOCS ของ index.html<br><a href="https://drive.google.com/drive/folders/1oI0bqczyU4Ij2PO6kxoBT228xXDj6Mol?usp=sharing" target="_blank" rel="noopener">เปิดผลงานใน Google Drive</a></div>'}
+DOCS.forEach(d=>{const li=document.createElement("li");li.innerHTML=`<button><strong>${d.t}</strong><span>${d.d||""}</span></button>`;li.firstChild.onclick=e=>open(d,li.firstChild);docs.append(li)});
+async function setup(){if(window.pdfjsLib&&!pdfjsLib.GlobalWorkerOptions.workerSrc){const u="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";const t=await (await fetch(u)).text();pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([t],{type:"text/javascript"}))}}
+async function open(d,btn){
+ docs.querySelectorAll("button").forEach(b=>b.removeAttribute("aria-current"));btn.setAttribute("aria-current","true");
+ cur=d;const my=++token;$("#vt").textContent=d.t;$("#dl").href=d.src;$("#dl").hidden=false;
+ pages.innerHTML='<div class="msg"><div class="spin"></div>กำลังโหลดเอกสาร…</div>';
+ try{await setup();pdf=await pdfjsLib.getDocument(d.src).promise;if(my!==token)return;["#zi","#zo","#fs"].forEach(s=>$(s).disabled=false);render()}
+ catch(e){pages.innerHTML=`<div class="msg">โหลดเอกสารไม่สำเร็จ<br><a href="${d.src}" target="_blank" rel="noopener">เปิดไฟล์ PDF ในแท็บใหม่</a></div>`}
+}
+function render(){
+ const my=token;pages.innerHTML="";const ratio=devicePixelRatio||1;
+ const obs=new IntersectionObserver(async es=>{for(const en of es){if(!en.isIntersecting||en.target.dataset.done)continue;en.target.dataset.done=1;obs.unobserve(en.target);
+  const pg=await pdf.getPage(+en.target.dataset.n);if(my!==token)return;const vp=pg.getViewport({scale:scale*Math.min(1,(pages.clientWidth-32)/pg.getViewport({scale:1}).width*1.0)*1});
+  const c=en.target;c.width=vp.width*ratio;c.height=vp.height*ratio;c.style.width=vp.width+"px";c.style.height=vp.height+"px";
+  await pg.render({canvasContext:c.getContext("2d"),viewport:vp,transform:ratio!==1?[ratio,0,0,ratio,0,0]:null}).promise}},{root:pages,rootMargin:"400px"});
+ pdf.getPage(1).then(p0=>{const v=p0.getViewport({scale:scale*Math.min(1,(pages.clientWidth-32)/p0.getViewport({scale:1}).width)});
+  for(let n=1;n<=pdf.numPages;n++){const c=document.createElement("canvas");c.dataset.n=n;c.style.width=v.width+"px";c.style.height=v.height+"px";c.setAttribute("role","img");c.setAttribute("aria-label",`${cur.t} หน้า ${n}`);pages.append(c);obs.observe(c)}});
+}
+$("#zi").onclick=()=>{scale=Math.min(3,scale+.25);render()};
+$("#zo").onclick=()=>{scale=Math.max(.5,scale-.25);render()};
+$("#fs").onclick=()=>{const v=$("#viewer");document.fullscreenElement?document.exitFullscreen():(v.requestFullscreen||v.webkitRequestFullscreen||(()=>window.open(cur.src,"_blank"))).call(v)};
+</script>
 </body>
 </html>
