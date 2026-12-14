@@ -50,12 +50,36 @@
     });
   }));
 
+  /* ภาพตัวอย่างจาก Drive: ถ้าโหลดไม่ได้ ให้แสดงตัวอย่างไฟล์จริงแทน */
+  const frameFor = (src, title) => {
+    const f = document.createElement('iframe');
+    f.src = src; f.title = title; f.allow = 'autoplay; fullscreen';
+    return f;
+  };
+  $$('.drive-thumb').forEach(img => {
+    const swap = () => { const f = frameFor(img.dataset.preview, img.alt); f.loading = 'lazy'; img.replaceWith(f); };
+    if (img.complete && img.getAttribute('src') && !img.naturalWidth && img.loading !== 'lazy') swap();
+    else img.addEventListener('error', swap, { once: true });
+  });
+  $$('.play').forEach(b => b.addEventListener('click', () => {
+    b.parentElement.replaceChildren(frameFor(b.dataset.video, 'วิดีโอ Visual Effects ซอมบี้'));
+  }));
+
+  /* แท็บเลือกเอกสาร */
+  const tabs = $$('[role="tab"]');
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    tabs.forEach(t => {
+      t.setAttribute('aria-selected', String(t === tab));
+      document.getElementById(t.getAttribute('aria-controls')).hidden = t !== tab;
+    });
+  }));
+
   /* คัดลอกอีเมล */
   const copy = $('.copy');
   if (copy) copy.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(copy.dataset.copy); copy.textContent = 'Copied ✓'; }
+    try { await navigator.clipboard.writeText(copy.dataset.copy); copy.textContent = 'คัดลอกแล้ว ✓'; }
     catch { copy.textContent = 'คัดลอกไม่ได้'; }
-    setTimeout(() => (copy.textContent = 'Copy'), 2000);
+    setTimeout(() => (copy.textContent = 'คัดลอก'), 2000);
   });
 
   /* ขยายรูป */
@@ -81,10 +105,14 @@
     return lib;
   }));
 
-  // กรณีตัวอ่านใช้ไม่ได้ (เช่น เปิดไฟล์จากเครื่องโดยตรง) ให้ใช้ตัวอ่านของเบราว์เซอร์แทน
-  function fallback(reader) {
+  // โหลดไม่สำเร็จ: แจ้งเตือนและให้ลิงก์สำรอง / เปิดไฟล์จากเครื่อง: ใช้ตัวอ่านของเบราว์เซอร์
+  function fallback(reader, failed) {
     const stage = $('.r-stage', reader);
     $('.r-tools', reader).remove();
+    if (failed) {
+      stage.innerHTML = `<p class="r-alert" role="alert">โหลดเอกสารไม่สำเร็จ<br><a href="${reader.dataset.pdf}" target="_blank" rel="noopener">เปิดไฟล์ PDF โดยตรง</a> หรือ <a href="https://drive.google.com/drive/folders/1oI0bqczyU4Ij2PO6kxoBT228xXDj6Mol?usp=sharing" target="_blank" rel="noopener">ดูใน Google Drive</a></p>`;
+      return;
+    }
     stage.classList.add('embed');
     stage.innerHTML = '';
     const frame = document.createElement('iframe');
@@ -105,7 +133,7 @@
       }).promise;
     } catch (error) {
       console.warn('PDF viewer:', error);
-      return fallback(reader);
+      return fallback(reader, true);
     }
 
     const pages = [];
